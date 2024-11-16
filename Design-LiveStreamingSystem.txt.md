@@ -18,7 +18,6 @@ Step 6: Finally, the video starts to arrive at the viewer’s video player.
  
 Step 7-8: To support replay, videos can be optionally stored in storage such as Amazon S3. 
 
--- 
-Subscribe to our weekly newsletter to get a Free System Design PDF (158 pages): https://bit.ly/bbg-social
+![image](https://github.com/user-attachments/assets/32acd6a6-de8f-4aea-b3c5-5325362b9d8d)
 
-image.png
+
