@@ -29,3 +29,66 @@ Kafka ensures data durability and availability through replication. Each partiti
 <img width="698" alt="image" src="https://github.com/user-attachments/assets/4dda9908-9670-487b-9eff-705bc56b1d55" />
 
 Souce/Credit: https://www.linkedin.com/posts/sina-riyahi_csharp-efcore-dotnet-activity-7274343832584941568-d3Qd?utm_source=share&utm_medium=member_desktop
+
+
+What you must know about Kafka?
+
+👉 What is Apache Kafka?
+
+Apache Kafka is a distributed event store and streaming platform.
+
+It began as an internal project at LinkedIn.
+
+Over time, it grew rapidly and today, some of the largest data pipelines in the world use Kafka.
+
+Organizations like Netflix and Uber rely on it for their workflows.
+
+👉 Kafka Messages, Topics, and Partitions
+
+The basic unit of data in Kafka is a Message
+
+Think of a message like a record in a database table. It is transmitted as an array of bytes.
+
+Every message goes to a particular Topic.
+
+You can compare Kafka Topics to a database table or a folder on your computer.
+
+Topics are also made up of multiple partitions.
+
+Partitions improve the redundancy and make the topics horizontally scalable.
+
+👉 Kafka Producers and Kafka Consumer
+
+Producers in Kafka create new messages, batch them, and send them over to a Kafka topic.
+
+A producer also balances messages across the different partitions of a topic.
+
+You can provide a custom partitioning strategy to control the distribution of messages.
+
+Kafka Consumers read messages from a broker.
+
+One or more consumers work as a consumer group to consume messages from a topic.
+
+A consumer instance is tied to a particular partition.
+
+In other words, a partition is owned by a consumer instance.
+
+👉 Kafka Broker and Cluster
+
+A single Kafka server is known as a Broker.
+
+A broker can handle thousands of partitions and millions of messages/second.
+
+Think of the broker as a bridge between the producer and consumer.
+
+It receives messages from producers and handles fetch requests from the consumer.
+
+But the broker as part of a Kafka Cluster
+
+A Kafka Cluster consists of several brokers and provides features like replication.
+
+Every partition is replicated across multiple brokers ensuring high availability and redundancy.
+
+![image](https://github.com/user-attachments/assets/8e00b323-58ad-4243-b227-ad98e3d59b99)
+
+Source/Credit: https://www.linkedin.com/posts/saurabh-dashora_what-you-must-know-about-kafka-what-activity-7275398305990262784-cSl-?utm_source=share&utm_medium=member_desktop
