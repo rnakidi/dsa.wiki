@@ -39,5 +39,4 @@ The evolution of CI/CD has transformed significantly in recent years. Let's expl
 
 ![image](https://github.com/user-attachments/assets/cbab2f42-350e-4b40-8e0b-b7f5fc98e95e)
 
-Source/Credit: 
-![image](https://github.com/user-attachments/assets/8f1f5aa0-6e5f-4d82-9307-b347a8d4739e)
+Source/Credit: https://www.linkedin.com/posts/dileeppandiya_devops-cicd-cloudnative-activity-7266656192268058624-pwbx?utm_source=share&utm_medium=member_desktop
