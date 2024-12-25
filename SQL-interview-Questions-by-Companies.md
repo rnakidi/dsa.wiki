@@ -1,4 +1,5 @@
-List of the [hashtag#SQL](https://www.linkedin.com/feed/hashtag/?keywords=sql&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7276431267502374912) questions we solved over the past 2 months:
+List of the [hashtag#SQL](https://www.linkedin.com/feed/hashtag/?keywords=sql&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7276431267502374912) questions:
+
 🔹SQL56: ESPN https://lnkd.in/gD8uBP_Q
 
 🔹SQL55: Amazon https://lnkd.in/gHAc4sfU
