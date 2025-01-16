@@ -1,0 +1,1 @@
+https://github.com/paypal/resteasy-spring-boot/blob/master/sample-app/src/main/java/com/sample/app/Application.java
