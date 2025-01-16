@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/65638066/how-does-spring-auto-convert-objects-to-json-for-restcontroller/65638232
