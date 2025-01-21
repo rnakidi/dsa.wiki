@@ -1,0 +1,1 @@
+[Jenkins](https://boozallen.github.io/sdp-docs/learning-labs/1/local-development/3-configure-jenkins.html#:~:text=The%20initial%20admin%20password%20is,secrets%2FinitialAdminPassword%20within%20the%20container.&text=Copy%20and%20paste%20this%20password%20into%20the%20text%20box%20in%20Jenkins.)
